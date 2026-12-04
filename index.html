@@ -50,7 +50,8 @@
 <!-- Контейнер для графика Lightweight Charts -->
 <!-- <div id="tradingview_61bf3" style="position:absolute; top:50px; left:15%; width:85%; height:600px; z-index:10; display:none; background:#21252c;"></div> -->
 <!-- <div id="tradingview_61bf3" style="position:absolute; top:50px; left:15%; width:85%; height:calc(100vh - 80px); z-index:10; display:none; background:#21252c;"></div> -->
-<div id="tradingview_61bf3" style="position:absolute; top:0px; left:0px; width:100vw; height:100vh; z-index:10; display:none; background:#21252c;"></div>
+<!-- <div id="tradingview_61bf3" style="position:absolute; top:0px; left:0px; width:100vw; height:100vh; z-index:10; display:none; background:#21252c;"></div> -->
+<div id="tradingview_61bf3" style="position:absolute; top:0px; left:15%; width:85%; height:100vh; z-index:10; display:none; background:#21252c;"></div>
 <!-- ⬇️ ДОБАВИТЬ ПАНЕЛЬ ИНСТРУМЕНТОВ ⬇️ -->
 <div id="drawing-toolbar" style="position: absolute; top: 60px; left: 16%; z-index: 20; display: none; flex-direction: column; gap: 5px;">
     <button class="draw-btn" data-tool="trend-line" title="Трендовая линия">📈</button>
@@ -352,9 +353,13 @@
 		<br>
 		<input class="checkbox" type="checkbox" id="poc" title="Показывает на левой гисторамме максимальные значения если они больше 6"><label>включить POC</label>
 		<br>
+		<input class="checkbox" type="checkbox" id="volume_mode" title="Объёмы по возвратам (TPO): объём растёт только если цена ушла и вернулась"><label>Объёмы по возвратам</label>
+		<br>
 		<input class="checkbox" type="checkbox" id="blok_shema" title="Отображает на фоне картинку ориентир."><label>картинка фоном</label>
 		<br>
 		<input class="checkbox" type="checkbox" id="trading_view_graff" title="Показать граффик от TradingView в реальном времени."><label>График TradingView</label>
+		<br>
+		<input class="checkbox" type="checkbox" id="sync_histogram_tv" title="Привязать уровни левой гистограммы к ценам графика TradingView"><label>Синхронизация с графиком</label>
 		<br>
 		<input class="checkbox" type="checkbox" id="drawing_tools_on" title="Показать панель инструментов для рисования на графике"><label>Панель рисования</label>
 		<br>
